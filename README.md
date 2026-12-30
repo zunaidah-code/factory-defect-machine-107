@@ -526,7 +526,7 @@ Although the dataset is synthetic, the analytical methodology is transferable to
 
 **Zunaidah binti Sabudin**
 
-Industrial Physics | Quality Assurance | Data Analytics
+Certified Officer in Quality Assurance of Higher Education | Industrial Physics | Data Analytics & Data Science
 
 With a background in Industrial Physics and Institutional Academic Quality Assurance, I am interested in applying data analytics and data science to quality management, organisational performance and evidence-based decision-making.
 
