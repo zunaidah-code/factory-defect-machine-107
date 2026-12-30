@@ -1,6 +1,5 @@
 # 🏭 Manufacturing Defect Analysis: Machine 107
 ![Factory Defect Dashboard](dashboard.png)
-### Machine 107 defect increase from 2.55% to 7.72% due to overheat | 1,844 inspection records
 
 ### Investigating a Threefold Increase in Machine Defect Rate
 
